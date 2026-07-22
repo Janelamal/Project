@@ -1,0 +1,244 @@
+.containerr {
+  max-width: 600px;
+  /* margin: 50px auto; */
+  margin-top: 150px;
+  margin-left: 450px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+h1 {
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Input Group Styling */
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Button Styling */
+.btn {
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: #fff;
+  background: #007bff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-right: 10px;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+/* Result Section */
+.result {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.result .category {
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* Diet Section */
+.diet-section {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.diet-section h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.diet-section p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+
+  .diet-section img {
+      width: 100%; /* Full width */
+      max-width: 400px; /* Maximum size for large screens */
+      height: auto;
+      margin: 15px 0; /* Vertical spacing */
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      display: block; /* Ensures images stack vertically */
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+
+/* Animation Section */
+.animation {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.animation img {
+  width: 300px; /* Increased size */
+height: auto;
+border-radius: 12px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Close Button */
+.close-btn {
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  color: #fff;
+  background: #dc3545;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #c82333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .btn,
+  .close-btn {
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    
+  }
+
+  .diet-section img {
+      width: 90%;
+  }
+  .animation img {
+      width: 250px; /* Adjusted size for mobile */
+    }
+}
+.hamburger-menu {
+  position: relative;
+  top: 20px;
+  right: 20px;
+  background-color: white; /* White background for visibility */
+  border-radius: 50%; /* Rounded container */
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+}
+
+.menu-button {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #00796b;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.menu-dropdown ul {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+}
+
+.menu-dropdown li {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #00796b;
+}
+
+.menu-dropdown li:hover {
+  background: #e1f5fe;
+}
+.bmi-heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff6600; /* Bright color for excitement */
+  font-family: 'Poppins', sans-serif; /* A modern font */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+.arrow-container {
+  display: flex;
+  justify-content: space-between;
+  position: absolute; /* Allow precise placement */
+  top: 30px; /* Adjust this value to match the pink border */
+  left: 0;
+  right: 70px;
+  padding: 0 20px;
+  align-items: center; /* Keep arrows aligned on both sides */
+}
+
+.nav-arrow {
+  background: none;
+  border: none;
+  font-size: 50px;
+  cursor: pointer;
+}
+.nav-arrow right-arrow{
+  margin-right: auto; /* Pushes the arrow left */
+  margin-left: 150px;
+}

@@ -1,0 +1,150 @@
+/* White box for the orders section */
+.orders-container {
+  max-width: 600px;
+  width: 100%;
+  margin: 50px auto; /* Centering without extra div */
+  padding: 20px;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Add spacing between order details */
+.orders-container > ul {
+  list-style: none;
+  padding: 0;
+}
+
+.orders-container li {
+  background-color: #f9f9f9; /* Light background for each order */
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px; /* Space between each order */
+  text-align: left;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for each order */
+}
+
+/* Spacing between each order detail */
+.orders-container li p {
+  margin: 10px 0; /* Space between paragraphs */
+}
+
+/* Product list inside each order */
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.product-list li {
+  background-color: #e0e0e0; /* Light gray background for each product */
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+.orders-container li p:first-child {
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+/* Style for Cancel Button */
+.cancel-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background-color: #cc0000;
+}
+.hamburger-menu {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: white;
+  border-radius: 50%;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000; /* Ensures it stays above other elements */
+}
+
+.menu-button {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #00796b;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.menu-dropdown ul {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+}
+
+.menu-dropdown li {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #00796b;
+}
+
+.menu-dropdown li:hover {
+  background: #e1f5fe;
+}
+
+/* Stylish button */
+.orders-container button {
+  background: linear-gradient(135deg, #ff7eb3, #ff758c);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  outline: none;
+}
+
+/* Hover effect */
+.orders-container button:hover {
+  background: linear-gradient(135deg, #ff5c8a, #ff4b6d);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Focus effect */
+.orders-container button:focus {
+  outline: 2px solid #ff4b6d;
+}
+
+/* Responsive styling */
+@media (max-width: 600px) {
+  .orders-container button {
+    width: 100%;
+    padding: 10px 0;
+  }
+}

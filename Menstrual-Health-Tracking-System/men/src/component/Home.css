@@ -1,0 +1,118 @@
+
+
+.movingNote {
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  background-color: #f8d7da; 
+  color: #721c24;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: bold;
+  border-bottom: 2px solid #f5c6cb;
+  position: fixed;
+  top: 0;
+  z-index: 1000; 
+}
+
+.movingNote span {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 10s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.container1{
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color:rgb(147, 203, 184);
+   background-image: url("./Images/jebifina.png"); 
+  color: #fff;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.avatarContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 300px; /* Increased size */
+  height: 300px; /* Increased size */
+  border-radius: 50%;
+  background-color: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.avatarImage {
+  font-size: 150px; /* Increased font size */
+}
+
+.greeting {
+  color: black;
+  font-size: 50px;
+}
+
+.description {
+  text-align: center;
+  margin: 10px 20px;
+  font-size: 30px;
+  color: blue;
+}
+
+.buttonsContainer {
+  margin: 20px 0;
+}
+
+.signUpButton {
+  background-color: #42a5f5;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.loginButton {
+  background-color: #ef9a9a;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.disclaimer {
+  font-size: 20px;
+  color:black;
+  text-align: center;
+  margin-top: 20px;
+  width: 80%;
+}
+.avatar {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.avatar:hover {
+  transform: scale(1.1);
+}

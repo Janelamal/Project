@@ -1,0 +1,214 @@
+.container5 {
+    max-width: 1100px;
+    margin: 70px auto 50px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fbeaff;
+    color: #333;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #6a0dad;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    width: 250px; /* Keep a uniform width */
+    min-height: 280px; /* Ensure all cards have a fixed height */
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    position: relative;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .quantity-box {
+    margin-top: auto; /* Pushes the Qty section to the bottom */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding-top: 10px;
+  }
+  
+  .qty-label {
+    font-size: 14px;
+    font-weight: bold;
+  }
+  
+  .qty-btn {
+    padding: 5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .qty-btn:hover {
+    background: #a82463;
+  }
+  
+  .qty-value {
+    font-size: 16px;
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+  }
+  
+  .button {
+    display: inline-block;
+    padding: 12px 18px;
+    background-color: #d63384;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .button:hover {
+    background-color: #a82463;
+  }
+  
+  .button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .cart {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .cart ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .cart li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .reviews-section {
+    margin-top: 30px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .reviews-section p {
+    font-size: 14px;
+    padding: 5px 0;
+  }
+  
+  .hamburger-menu {
+    position: absolute;
+    margin-top: 10px;
+    right: 20px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .menu-button {
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #00796b;
+  }
+  
+  .menu-dropdown {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    width: 200px;
+  }
+  
+  .menu-dropdown ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .menu-dropdown li {
+    padding: 12px;
+    cursor: pointer;
+    color: #00796b;
+    font-size: 14px;
+    transition: background 0.2s ease-in-out;
+  }
+  
+  .menu-dropdown li:hover {
+    background: #e1f5fe;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .grid {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+  }
+
+  .arrow-container {
+    display: flex;
+    justify-content: space-between;
+    position: absolute; /* Allow precise placement */
+    top: 30px; /* Adjust this value to match the pink border */
+    left: 0;
+    right: 70px;
+    padding: 0 20px;
+    align-items: center; /* Keep arrows aligned on both sides */
+  }
+  
+  .nav-arrow {
+    background: none;
+    border: none;
+    font-size: 50px;
+    cursor: pointer;
+  }
+  .nav-arrow right-arrow{
+    margin-right: auto; /* Pushes the arrow left */
+    margin-left: 150px;
+  }
+  

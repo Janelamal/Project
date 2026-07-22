@@ -1,0 +1,208 @@
+.reminder-container {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url('./Images/jebifina.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #fff;
+}
+
+/* Card Styling */
+.reminder-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  padding: 25px;
+  width: 400px;
+  text-align: center;
+  animation: fadeIn 1s;
+}
+
+.reminder-title {
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #d35400;
+}
+
+.reminder-input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.reminder-input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.reminder-input-group select,
+.reminder-input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.add-reminder-button {
+  background: #e67e22;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.add-reminder-button:hover {
+  background: #cf6e1b;
+}
+
+.reminder-list {
+  margin-top: 20px;
+  text-align: left;
+  border-top: 2px solid #e67e22;
+  padding-top: 10px;
+}
+
+.no-reminders {
+  font-style: italic;
+  color: #888;
+}
+
+.reminder-item {
+  background: black;
+  border: 1px solid #f5cba7;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.delete-button:hover {
+  background: #d62c1a;
+}
+
+.send-reminder-button {
+  background: #3498db;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 10px;
+  transition: background 0.3s;
+}
+
+.send-reminder-button:hover {
+  background: #2980b9;
+}
+.hamburger-menu {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: white; /* White background for visibility */
+  border-radius: 50%; /* Rounded container */
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hamburger-menu {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: white; /* White background for visibility */
+  border-radius: 50%; /* Rounded container */
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-button {
+  font-size: 24px;
+  background: none;  /* Ensures no background */
+  border: none;
+  cursor: pointer;
+  color: #00796b;  /* Icon color */
+  outline: none;  /* Removes focus outline */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; /* Removes unwanted padding */
+}
+
+.menu-button:focus, 
+.menu-button:active {
+  outline: none;
+  box-shadow: none;
+  background: none; /* Ensures no background appears */
+}
+
+
+.menu-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.menu-dropdown ul {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+}
+
+.menu-dropdown li {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #00796b;
+}
+
+.menu-dropdown li:hover {
+  background: #e1f5fe;
+}
+.send-reminder-button {
+  background: #3498db;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 10px;
+  transition: background 0.3s;
+}
+
+.send-reminder-button:hover {
+  background: #2980b9;
+}

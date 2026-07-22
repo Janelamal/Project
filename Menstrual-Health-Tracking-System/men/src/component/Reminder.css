@@ -1,0 +1,158 @@
+.reminder-container {
+    width: 380px;
+    margin: 150px auto;
+    /* margin-left: 500px; */
+    padding: 20px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: "Arial", sans-serif;
+  }
+  
+  .reminder-container h2 {
+    color: #333;
+    margin-bottom: 18px;
+    font-size: 20px;
+    font-weight: 600;
+  }
+  
+  .reminder-container label {
+    font-size: 14px;
+    color: #555;
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+  
+  .reminder-container select,
+  .reminder-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #f9f9f9;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+  
+  .reminder-container select:focus,
+  .reminder-container input:focus {
+    border-color: #4CAF50;
+  }
+  
+  .reminder-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .reminder-container button:hover {
+    background: #45a049;
+  }
+  
+  @media (max-width: 400px) {
+    .reminder-container {
+      width: 90%;
+      padding: 15px;
+    }
+  
+    .reminder-container h2 {
+      font-size: 18px;
+    }
+  
+    .reminder-container button {
+      font-size: 15px;
+    }
+  }
+  
+.hamburger-menu {
+  position: absolute;
+  margin-top: 30px;
+  /* bottom: 50px; */
+  /* right: 20px; */
+  background-color: white; /* White background for visibility */
+  border-radius: 50%; /* Rounded container */
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-button {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #00796b;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.menu-dropdown ul {
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+}
+
+.menu-dropdown li {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #00796b;
+}
+
+.menu-dropdown li:hover {
+  background: #e1f5fe;
+}
+
+.moving-note {
+  width: 100%;
+  background:#f8d7da;
+  color: #333;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  text-align: center;
+}
+
+.arrow-container {
+  display: flex;
+  justify-content: space-between;
+  position: absolute; /* Allow precise placement */
+  top: 50px; /* Adjust this value to match the pink border */
+  left: 0;
+  right: 80px;
+  padding: 0 20px;
+  align-items: center; /* Keep arrows aligned on both sides */
+}
+
+.nav-arrow {
+  background: none;
+  border: none;
+  font-size: 50px;
+  cursor: pointer;
+}
+.nav-arrow right-arrow{
+  margin-right: auto; /* Pushes the arrow left */
+  margin-left: 150px;
+}

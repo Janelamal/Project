@@ -1,0 +1,250 @@
+.conti{
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    transition: background 0.3s, color 0.3s;
+  }
+  
+  /* Dark Mode */
+  .dark-mode {
+  
+    
+  background-color: #333;
+    color:red;
+  }
+  
+  /* Theme Toggle Button */
+  #themeToggle {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    padding: 10px 15px;
+    background: #ff4081;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  #themeToggle:hover {
+    background: #d81b60;
+  }
+  
+  /* Info Box */
+  .info-box-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+  }
+  
+  .info-box {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    max-width: 500px;
+    text-align: center;
+  }
+  
+  /* Features */
+  .feature {
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    display: block;
+  text-decoration: none;
+  }
+  
+.feature:hover {
+  opacity: 0.8;
+}
+  .cycle { background: #ff4f81; }
+  .symptoms { background: #ff784f; }
+  .health { background: #ffbb42; }
+  .plan { background: #55c57a; }
+  
+  /* FAQ Section */
+  .faq-section {
+    margin-top: 20px;
+  }
+  
+  .faq-question {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    width: 80%;
+    text-align: center;
+    border-radius: 5px;
+  }
+  
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+    padding: 0;
+    background: #f9f9f9;
+    border-left: 4px solid #007bff;
+  }
+  
+  /* When FAQ is open */
+  .faq.open .faq-answer {
+    max-height: 200px; /* Adjust as needed */
+    padding: 10px;
+  }
+  
+  /* Social Share */
+  .social-share {
+    margin-top: 20px;
+  }
+  
+  .share-btn {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .share-btn:hover {
+    background: #1ea455;
+  }
+  
+  /* Video Section */
+  .video-container {
+    margin-top: 30px;
+  }
+  
+  .video-container iframe {
+    width: 80%;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .progress-bar {
+        width: 90%;
+    }
+  
+    #themeToggle {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+  
+    .faq-question {
+        width: 90%;
+    }
+  
+    .video-container iframe {
+        height: 200px;
+    }
+  }
+  
+  /* Center the table */
+  .table-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 30px auto;
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* Table styling */
+  table {
+    width: 60%; /* Adjust width as needed */
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  /* Table Headers */
+  th {
+    background: #ff4081;
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+  }
+  
+  /* Table Cells */
+  td {
+    padding: 10px;
+    border-bottom: 1px solid red;
+    font-size: 16px;
+  }
+  
+  /* Center text inside table */
+  th, td {
+    text-align: center;
+  }
+  
+  /* Responsive Table */
+  @media (max-width: 768px) {
+    table {
+      width: 90%;
+    }
+  }
+
+  .hamburger-menu1 {
+    position: absolute;
+    margin-top: 50px;
+    right: 20px;
+    background-color: white; /* White background for visibility */
+    border-radius: 50%; /* Rounded container */
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .menu-button1 {
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #00796b;
+  }
+  
+  .menu-dropdown1 {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+  
+  .menu-dropdown1 ul {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+  }
+  
+  .menu-dropdown1 li {
+    padding: 10px 15px;
+    cursor: pointer;
+    color: #00796b;
+  }
+  
+  .menu-dropdown1 li:hover {
+    background: #e1f5fe;
+  }

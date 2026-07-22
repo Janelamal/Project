@@ -1,0 +1,206 @@
+/* General styles */
+.containeri {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    overflow: visible;
+  }
+  .navbare {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    flex-wrap: wrap;  /* Allows items to wrap instead of overflowing */
+    width: 100%;
+    box-sizing: border-box;
+    overflow: visible;
+    position: relative;
+    z-index: 10; /* Lower than the hamburger menu */
+
+ /* Prevents overflow */
+}
+
+  
+  
+  .nav-linkse {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Reduce gap if needed */
+    max-width: 100%; /* Allow it to take full space */
+    flex-wrap: wrap;
+}
+
+  .logoe {
+    font-weight: bold;
+    color: #e6007e;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 32px;
+  }
+  .dropdowne {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    min-width: 180px;
+    padding: 10px 0;
+    z-index: 9999; /* Ensure it's above other elements */
+}
+  
+  /* Dropdown Menu */
+  .nav-iteme {
+    position: relative;
+    font-size: 30px;
+  }
+  
+  
+  
+  .nav-iteme:hover .dropdowne {
+    display: flex;
+  }
+  
+  .dropdowne span, .dropdown-linke {
+    padding: 10px 20px;
+    display: block;
+    font-size: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .dropdowne span:hover, .dropdown-linke:hover {
+    background-color: pink;
+    color: white;
+  }
+  
+  
+  .nav-iteme span, .about-text {
+    font-size: 24px; /* Increase font size */
+    font-weight: bold;
+    cursor: pointer;
+    color: black;
+    transition: color 0.3s ease;
+  }
+  
+  .about-text {
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: black;
+    padding-right: 50px;
+    transition: color 0.3s ease;
+  }
+  
+  .about-text:hover {
+    color: #e6007e;
+  }
+  
+  /* Product section */
+  .product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    gap: 20px;
+  }
+  .product-container {
+    padding-top: 100px; /* Push content down */
+  }
+  .product-card {
+    width: 300px;
+    text-align: center;
+    position: relative;
+  }
+  
+  .product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  .product-card .hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+  }
+  
+  .product-card:hover .hover-img {
+    opacity: 1;
+  }
+  
+  .product-card:hover .default-img {
+    opacity: 0;
+  }
+  
+  .product-card h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+  
+  .product-card p {
+    font-size: 20px;
+    color: #e6007e;
+  }
+
+  
+  .hamburger-menu1 {
+    position: fixed; /* Keeps it outside the navbar */
+    top: 20px; /* Adjust position from the top */
+    right: 20px; /* Adjust position from the right */
+    padding: 10px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Ensure it's above everything */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+  /* Style the Menu Button */
+  .menu-button1 {
+    font-size: 24px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #00796b;
+  }
+  
+  /* Dropdown Styling */
+  .menu-dropdown1 {
+    position: absolute;
+    top: 50px;
+    right: 10px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    z-index: 9999; /* Ensure it's above everything */
+    width: 180px;
+    text-align: left;
+}
+  
+  .menu-dropdown1 ul {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+  }
+  
+  .menu-dropdown1 li {
+    padding: 10px 15px;
+    cursor: pointer;
+    color: #00796b;
+    transition: background 0.3s;
+  }
+  
+  .menu-dropdown1 li:hover {
+    background: #e1f5fe;
+  }
+  
